@@ -4,7 +4,7 @@ on:
   schedule:
     # A cada 2 horas, das 10:00 às 00:00 UTC (= 07:00 às 21:00 em Recife/Brasília, UTC-3).
     # A execução das 10:00 UTC (07:00 local) envia o resumo semanal.
-    - cron: "0 10,12,14,16,18,20,22,0 * * *"
+        - cron: '0 10,15,20 * * *'
   workflow_dispatch:   # botão "Run workflow": roda na hora e envia o resumo semanal (teste)
 
 permissions:
